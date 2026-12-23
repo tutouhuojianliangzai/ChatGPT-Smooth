@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "轻阅 · ChatGPT 长对话优化",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "description": "离开视野的历史消息按需渲染，保留原有的对话界面、滚动和查找方式。仅在本机运行。",
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "exclude_matches": ["https://chatgpt.com/codex*", "https://chatgpt.com/admin/*"],
+      "run_at": "document_idle",
+      "css": ["smooth.css"],
+      "js": ["smooth.js"]
+    }
+  ]
+}

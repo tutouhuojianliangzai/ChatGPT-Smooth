@@ -1,0 +1,9 @@
+/* The attribute contains the original content-box height, in 1/64 CSS pixels.
+   Do not hide, remove or replace text. Chromium can reveal a search hit
+   immediately, even before IntersectionObserver delivers the next entry. */
+@media screen {
+  [data-cgs-height]:not(:focus-within, :hover, :target) {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto calc(attr(data-cgs-height type(<number>)) / 64 * 1px);
+  }
+}

@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/README.md
+!/extension/
+/extension/*
+!/extension/manifest.json
+!/extension/smooth.js
+!/extension/smooth.css
+!/extension/icon16.png
+!/extension/icon32.png
+!/extension/icon48.png
+!/extension/icon128.png
