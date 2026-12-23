@@ -1,4 +1,4 @@
-# 轻阅 · ChatGPT 长对话优化
+# ChatGPT 长对话优化
 
 适用于 Windows 版 Microsoft Edge 中的 https://chatgpt.com。安装后自动运行，不需要登录扩展、配置快捷键或手动折叠。ChatGPT 桌面应用不加载 Edge 扩展。
 
